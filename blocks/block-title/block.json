@@ -1,0 +1,20 @@
+{
+  "name" : "atr/block-title",
+  "title" : "Block Title",
+  "icon": "admin-site",
+  "description": "My awesome custom block.",
+  "apiVersion": 2,
+  "textdomain": "atr",
+  "style": "./style.css",
+  "supports": {
+      "align" : false,
+      "mode"  : true,
+      "jsx"   : true,
+      "anchor": true
+  },
+  "acf": {
+      "mode": "preview",
+      "renderTemplate": "./template.php",
+      "editMode": true
+  }
+}

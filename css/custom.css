@@ -1,0 +1,38 @@
+#comments {
+  max-width: 1140px;
+  margin: 50px auto;
+}
+
+.children {
+  margin-left: 20px;
+}
+
+#respond {
+  margin-top: 40px;
+  display: grid;
+  gap: 10px;
+}
+
+.comment-form-comment {
+  margin: 10px 0;
+}
+
+.submit {
+  outline: none;
+  background-color: transparent;
+  color: #1c1c1c;
+  padding: 13px 35px;
+  text-transform: uppercase;
+  border: 1px solid #1c1c1c;
+  font-weight: 700;
+  margin: 0 auto;
+}
+
+.comment-form-comment {
+  display: flex;
+  flex-direction: column;
+}
+
+.required {
+  color: red;
+}

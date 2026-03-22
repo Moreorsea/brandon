@@ -1,0 +1,14 @@
+#about {
+  padding: 50px 0;
+  z-index: 10; }
+
+#about{
+  background: #fff;}
+
+#about .about_block img {
+  top: -1px;
+}
+
+#about .about_block .col-md-3 {
+  padding: 20px 0;
+}
